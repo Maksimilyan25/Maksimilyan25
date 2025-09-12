@@ -12,8 +12,8 @@
 
 ## Проекты
 - [Foogram](https://github.com/Maksimilyan25/foodgram): Веб-сервис для ваших рецептов.
-- [SHOP]([https://github.com/Maksimilyan25/Blogicum](https://github.com/Maksimilyan25/backend_shop)): Магазин для продавцов и покупателей..
-- [TASKS FastAPI!]([https://github.com/Maksimilyan25/pohod](https://github.com/Maksimilyan25/Taski_fastapi)): Веб-сервис Tasks.
+- [SHOP](https://github.com/Maksimilyan25/backend_shop): Магазин для продавцов и покупателей..
+- [TASKS FastAPI!](https://github.com/Maksimilyan25/Taski_fastapi): Веб-сервис Tasks.
 - [JWT Auth](https://github.com/Maksimilyan25/drf_project)): Сервисное приложение на API..
 - [Kittygram](https://github.com/Maksimilyan25/kittygram_final): Веб-сервис для ваших питомцев. 
 
