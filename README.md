@@ -11,10 +11,10 @@
 - **Инструменты**: SQLAlchemy, Pydentic, Alembic, Git, Nginx, Docker, CI/CD, Postman, linux
 
 ## Проекты
-- [Foogram](https://github.com/Maksimilyan25/foodgram): Веб-сервис для ваших рецептов.
+- [Еда, я люблю тебя!](https://github.com/Maksimilyan25/foodgram): Веб-сервис для ваших рецептов.
 - [SHOP](https://github.com/Maksimilyan25/backend_shop): Магазин для продавцов и покупателей..
-- [TASKS FastAPI!](https://github.com/Maksimilyan25/Taski_fastapi): Веб-сервис Tasks.
-- [JWT Auth](https://github.com/Maksimilyan25/drf_project)): Сервисное приложение на API..
+- [TASKS FastAPI](https://github.com/Maksimilyan25/Taski_fastapi): Веб-сервис Tasks.
+- [Django service](https://github.com/Maksimilyan25/drf_project): Сервисное приложение на API.
 - [Kittygram](https://github.com/Maksimilyan25/kittygram_final): Веб-сервис для ваших питомцев. 
 
 ## Связь со мной
