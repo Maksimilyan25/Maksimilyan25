@@ -6,17 +6,16 @@
 
 ## Навыки
 - **Языки программирования**: Python
-- **Фреймворки**:  REST API,  FAST API, Parsing, Nginx, Docker, CI/CD, Postaman, Aiogram, Django, Django framework
-- **Базы данных**: SQLite, SQL, PosgreSQL
-- **Инструменты**: Git
+- **Фреймворки**:  FAST API, Aiogram, Django, Django framework
+- **Базы данных**: SQL, PosgreSQL
+- **Инструменты**: SQLAlchemy, Pydentic, Alembic, Git, Nginx, Docker, CI/CD, Postman, linux
 
 ## Проекты
 - [Foogram](https://github.com/Maksimilyan25/foodgram): Веб-сервис для ваших рецептов.
+- [SHOP]([https://github.com/Maksimilyan25/Blogicum](https://github.com/Maksimilyan25/backend_shop)): Магазин для продавцов и покупателей..
+- [TASKS FastAPI!]([https://github.com/Maksimilyan25/pohod](https://github.com/Maksimilyan25/Taski_fastapi)): Веб-сервис Tasks.
+- [JWT Auth](https://github.com/Maksimilyan25/drf_project)): Сервисное приложение на API..
 - [Kittygram](https://github.com/Maksimilyan25/kittygram_final): Веб-сервис для ваших питомцев. 
-- [Бlogikum](https://github.com/Maksimilyan25/Blogicum): Мини соц-сеть "Блогикум".
-- [ВсеВПоход!](https://github.com/Maksimilyan25/pohod): Сайт для похода.
-- [HappyBirthday](https://github.com/Maksimilyan25/happy_birthday): Сайт напоминалка о Дне рождении.
-- [Змейка](https://github.com/Maksimilyan25/the_snake): Игра змейка.
 
 ## Связь со мной
 - 📸 Instagram: [@iiimaksimilyan](https://instagram.com/iiimaksimilyan)
